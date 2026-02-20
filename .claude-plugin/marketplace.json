@@ -1,0 +1,19 @@
+{
+  "name": "browser-scout-marketplace",
+  "owner": {
+    "name": "stemado"
+  },
+  "plugins": [
+    {
+      "name": "browser-scout",
+      "description": "Stealth browser reconnaissance for automating websites with anti-detection. Scout page structure, execute actions, monitor network, then compose botasaurus-driver scripts.",
+      "version": "0.1.0",
+      "source": {
+        "source": "github",
+        "repo": "stemado/browser-scout"
+      },
+      "keywords": ["browser", "automation", "reconnaissance", "anti-detection", "stealth", "botasaurus"],
+      "license": "MIT"
+    }
+  ]
+}
