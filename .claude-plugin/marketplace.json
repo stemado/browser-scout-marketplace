@@ -9,8 +9,8 @@
       "description": "Stealth browser automation for websites with anti-detection. Scout page structure, execute actions, monitor network, then compose botasaurus-driver scripts.",
       "version": "0.2.0",
       "source": {
-        "source": "github",
-        "repo": "stemado/otto"
+        "source": "url",
+        "url": "https://github.com/stemado/otto.git"
       },
       "keywords": ["browser", "automation", "anti-detection", "stealth", "botasaurus"],
       "license": "MIT"
