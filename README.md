@@ -1,16 +1,16 @@
-# Browser Scout Marketplace
+# Otto Marketplace
 
-Claude Code plugin marketplace for [Browser Scout](https://github.com/stemado/browser-scout) — stealth browser reconnaissance with anti-detection.
+Claude Code plugin marketplace for [Otto](https://github.com/stemado/otto) — stealth browser automation with anti-detection.
 
 ## Install
 
 ```
-/plugin marketplace add stemado/browser-scout-marketplace
-/plugin install browser-scout@browser-scout-marketplace
+/plugin marketplace add stemado/otto-marketplace
+/plugin install otto@otto-marketplace
 ```
 
 ## Plugins
 
 | Plugin | Description |
 |--------|-------------|
-| [browser-scout](https://github.com/stemado/browser-scout) | Scout websites interactively, then compose production-grade botasaurus-driver automation scripts |
+| [otto](https://github.com/stemado/otto) | Automate any website by describing what you want in plain English. Anti-detection stealth, page scouting, XHR interception, credential safety, and workflow export. |
