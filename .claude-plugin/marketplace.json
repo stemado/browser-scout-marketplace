@@ -7,7 +7,7 @@
     {
       "name": "otto",
       "description": "Stealth browser automation for websites with anti-detection. Scout page structure, execute actions, monitor network, then compose botasaurus-driver scripts.",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "source": {
         "source": "url",
         "url": "https://github.com/stemado/otto.git"
